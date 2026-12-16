@@ -16,7 +16,6 @@ function map(rows) {
 }
 
 const blocks = {
-  facts: t => `<dl class="facts">${pairs(t).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`,
   nametags: t => `<ul class="tags">${pairs(t).flatMap(([c, v]) => (v.match(/\d+/g) || []).map(n => `<li class="tag ${esc(c.toLowerCase())}">${n} Steve</li>`)).join('')}</ul>`,
   items: t => `<ul class="items">${pairs(t).map(([f, v]) => `<li><img src="items/${esc(f)}.png" alt="" width="48" height="48">${esc(v)}</li>`).join('')}</ul>`,
   border: t => { const r = pairs(t); return map(r) + `<table class="sizes"><thead><tr><td></td><th scope="col">Overworld</th><th scope="col">Nether</th><th scope="col">End</th></tr></thead><tbody>${r.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th>${v.split(',').map(c => `<td>${esc(c.trim())}</td>`).join('')}</tr>`).join('')}</tbody></table>`; },

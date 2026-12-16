@@ -1,13 +1,11 @@
-# Last team standing
-
-Minecraft, February 8 to March 7. $5 each, winning team splits the pot evenly.
-
-```facts
-Teams: 1 to 3 players
-Lives: 6
-```
+# Minecraft last team standing
 
 ## Season
+
+### Dates and buy in
+
+- February 8 to March 7.
+- $5 each. Winning team splits the pot evenly.
 
 ### When to play
 
