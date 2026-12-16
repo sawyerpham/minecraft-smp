@@ -100,3 +100,4 @@ Held on the last play day of week 4. Starts at **TBD**. Anyone not online by **T
 - No grace period.
 - The border shrinks from 512x512 to 64x64 over 1 hour, then stays there until one team is left.
 - The winning team splits the pot evenly.
+
