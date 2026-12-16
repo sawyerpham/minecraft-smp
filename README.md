@@ -13,7 +13,7 @@ Blocks that draw something special, one `name: value` per line:
 | Block | Draws |
 | --- | --- |
 | `facts` | The list at the top |
-| `nametags` | `green`, `yellow` and `red` nametags |
+| `nametags` | One nametag per number, like `green: 6, 5`. Colors are `green`, `yellow` and `red` |
 | `items` | Banned items. The name is a picture in `site/items/` |
 | `border` | The map and the size table, as Overworld, Nether, End |
 

@@ -14,13 +14,15 @@ Lives: 6
 
 - Any death costs one, and you drop your items.
 - Playing under 2 hours from Monday to Sunday costs one too. AFK doesn't count.
-- You can't give them away. They show next to your name.
+- You can't give them away.
 - At zero you're out until the finale, which you can come back to watch.
 
+In game, the number next to your name is how many lives you have left:
+
 ```nametags
-green: 5 to 6
-yellow: 3 to 4
-red: 1 to 2
+green: 6, 5
+yellow: 4, 3
+red: 2, 1
 ```
 
 ## Grace
