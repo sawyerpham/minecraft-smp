@@ -32,14 +32,10 @@ a { color: inherit; text-underline-offset: 3px; }
 main img { max-width: 100%; }
 pre { margin-top: 14px; padding: 12px; overflow-x: auto; border: 1px solid var(--line); background: var(--card); font-size: .85rem; }
 
-/* greens are the grass shades from an in-game map */
 .map { display: block; width: 100%; max-width: 420px; margin-top: 16px; }
-.map rect { fill: #5f8529; }
-.map rect:nth-of-type(2) { fill: #527324; }
-.map rect:nth-of-type(3) { fill: #45611e; }
-.map rect:nth-of-type(4) { fill: #384f18; }
-.map .last { fill: #ff5555; }
-.map text { fill: #fff; font: 700 calc(64px * var(--u)) "Helvetica Neue", Arial, sans-serif; }
+.map rect { fill: var(--fg); fill-opacity: .07; stroke: var(--fg); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.map .last { fill: var(--red); fill-opacity: 1; stroke: none; }
+.map text { fill: var(--fg); font: 700 calc(64px * var(--u)) "Helvetica Neue", Arial, sans-serif; }
 .map .end { text-anchor: middle; }
 
 .items { display: grid; grid-template-columns: repeat(5, 1fr); max-width: 420px; gap: 4px; margin-top: 12px; padding: 0; list-style: none; text-align: center; font-size: .85rem; line-height: 1.3; }
