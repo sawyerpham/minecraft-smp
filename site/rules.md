@@ -37,7 +37,7 @@ Leave within 20 seconds of hitting or being hit by a player and you lose a life 
 
 ## Teams
 
-Sage, Owen and Sawyer approve teams. Truces are fine, but only one team wins the pot.
+Teams have to be approved. Truces are fine, but only one team wins the pot.
 
 ## Banned
 
@@ -49,7 +49,7 @@ minecart_tnt: TNT minecarts
 mace: Maces
 ```
 
-Hacks and x-ray get your whole team banned for the season, no refund. Anything a cheater got is deleted, no matter who has it. Sawyer makes the call.
+Hacks and x-ray get your whole team banned for the season, no refund. Anything a cheater got is deleted, no matter who has it. The server owner makes the call.
 
 ## Map
 
