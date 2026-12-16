@@ -11,7 +11,7 @@ services:
     networks: [default, deploy_default]
 
   sync:
-    image: alpine/git:latest
+    image: alpine/git:2.56.1
     entrypoint: [sh, -c]
     command:
       - |
