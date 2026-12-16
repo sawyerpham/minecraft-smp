@@ -3,17 +3,18 @@
 Minecraft, February 8 to March 7. $5 each, winning team splits the pot evenly.
 
 ```facts
-Minimum: 2 hours a week
-Open: Noon to midnight, every day but Tue and Thu
 Teams: 1 to 3 players
-Difficulty: Easy
 Lives: 6
 ```
 
+## When to play
+
+- The server is open noon to midnight, every day but Tuesday and Thursday.
+- Play at least 2 hours a week, Monday to Sunday, or you lose a life. AFK doesn't count.
+
 ## Lives
 
-- Any death costs one, and you drop your items.
-- Playing under 2 hours from Monday to Sunday costs one too. AFK doesn't count.
+- Any death costs one. So does missing the 2 hour minimum.
 - You can't give them away.
 - At zero you're out until the finale, which you can come back to watch.
 
@@ -50,6 +51,11 @@ mace: Maces
 ```
 
 Hacks and x-ray get your whole team banned for the season, no refund. Anything a cheater got is deleted, no matter who has it. The server owner makes the call.
+
+## World settings
+
+- Difficulty is easy.
+- Keep inventory is off.
 
 ## Map
 
