@@ -16,7 +16,7 @@ Lives: 6
 
 ### Teams
 
-Teams have to be approved. Truces are fine, but only one team wins the pot.
+Teams are 1 to 3 players and have to be approved. Truces are fine, but only one team wins the pot.
 
 ### Finale
 
@@ -32,7 +32,7 @@ Hacks and x-ray get your whole team banned for the season, no refund. Anything a
 
 ### Lives
 
-- Any death costs one. So does missing the 2 hour minimum.
+- Everyone starts with 6. Any death costs one, and so does missing the 2 hour minimum.
 - You can't give them away.
 - At zero you're out until the finale, which you can come back to watch.
 
