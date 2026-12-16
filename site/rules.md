@@ -11,32 +11,32 @@ Lives: 6
 
 ### When to play
 
-- The server is open noon to midnight, every day but Tuesday and Thursday.
-- Play at least 2 hours a week, Monday to Sunday, or you lose a life. AFK doesn't count.
+- Open noon to midnight, every day but Tuesday and Thursday.
+- Play 2 hours a week or lose a life. AFK doesn't count.
 
 ### Teams
 
-Teams are 1 to 3 players and have to be approved. Truces are fine, but only one team wins the pot.
+Teams are 1 to 3 players and have to be approved. Truces are fine.
 
 ### Finale
 
-Sunday, March 7. Start time TBD, and anyone not online by TBD is out.
-
-Everyone left has 1 life and no grace. The border shrinks from 512x512 to 64x64 over 1 hour, then stays there until one team is left.
+- Sunday, March 7 at TBD. If you're not on by TBD, you're out.
+- Everyone left has 1 life and no grace.
+- The border shrinks to 64x64 over 1 hour.
 
 ### Cheating
 
-Hacks and x-ray get your whole team banned for the season, no refund. Anything a cheater got is deleted, no matter who has it. The server owner makes the call.
+Hacks and x-ray get your whole team banned for the season, no refund.
 
 ## Survival
 
 ### Lives
 
-- Everyone starts with 6. Any death costs one, and so does missing the 2 hour minimum.
+- Everyone starts with 6. Any death costs one.
 - You can't give them away.
-- At zero you're out until the finale, which you can come back to watch.
+- At zero you're out, but you can watch the finale.
 
-In game, the number next to your name is how many lives you have left:
+The number next to your name is your lives left:
 
 ```nametags
 green: 6, 5
@@ -46,20 +46,18 @@ red: 2, 1
 
 ### Grace
 
-- 30 minutes at the start of the world, and 30 minutes after you die.
-- Only protects you from players.
+- Players can't hurt you for the first 30 minutes, or for 30 minutes after you die.
 - Ends early if you hit a player or open an enemy chest.
 
 ### Combat logging
 
-Leave within 20 seconds of hitting or being hit by a player and you lose a life and drop your inventory. Your game or internet crashing counts. Server crashes and the midnight shutdown don't.
+Leave within 20 seconds of hitting or being hit by a player and you lose a life and your inventory. Crashing counts.
 
 ## World
 
 ### Settings
 
-- Difficulty is easy.
-- Keep inventory is off.
+Easy difficulty, keep inventory off.
 
 ### Banned items
 
@@ -73,7 +71,7 @@ mace: Maces
 
 ### Map
 
-Shrinks when the server opens each Monday, centered on 0, 0. Anyone outside gets teleported in.
+Centered on 0, 0. Shrinks every Monday. If you're outside, you get teleported in.
 
 ```border
 Week 1: 2048x2048, 256x256, 2048x2048
