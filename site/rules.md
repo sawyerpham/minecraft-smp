@@ -14,7 +14,7 @@
 
 ### Teams
 
-Teams are 1 to 3 players and have to be approved. Truces are fine.
+Teams are 1 to 3 players and have to be approved. Truces are fine, but only one team can win.
 
 ### Finale
 
@@ -44,12 +44,12 @@ red: 2, 1
 
 ### Grace
 
-- Players can't hurt you for the first 30 minutes, or for 30 minutes after you die.
-- Ends early if you hit a player or open an enemy chest.
+- Players can't hurt you for the first 30 minutes of the season.
+- They also can't for 30 minutes after you die, but that ends early if you hit a player or open an enemy chest.
 
 ### Combat logging
 
-Leave within 20 seconds of hitting or being hit by a player and you lose a life and your inventory. Crashing counts.
+Leave within 20 seconds of hitting or being hit by a player and you lose a life and your inventory. Crashing counts. Server crashes and the midnight shutdown don't.
 
 ## World
 
