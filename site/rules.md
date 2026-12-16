@@ -4,13 +4,22 @@
 
 ### Dates and buy in
 
-- February 8 to March 7.
+- TBD to TBD.
 - $5 each. Winning team splits the pot evenly.
 
 ### When to play
 
-- Open noon to midnight, every day but Tuesday and Thursday.
-- Playing under 2 hours in a week removes a life. AFK time doesn't count.
+| Day | Open |
+| --- | --- |
+| Monday | Noon to midnight |
+| Tuesday | Closed |
+| Wednesday | Noon to midnight |
+| Thursday | Closed |
+| Friday | Noon to midnight |
+| Saturday | Noon to midnight |
+| Sunday | Noon to midnight |
+
+Playing under 2 hours in a week removes a life. AFK time doesn't count.
 
 ### Teams
 
@@ -18,7 +27,7 @@ Teams are 1 to 3 players and have to be approved. Truces are fine, but only one 
 
 ### Finale
 
-- Sunday, March 7 at TBD. Anyone not online by TBD is out.
+- Last play day of week 4, starting at TBD. Anyone not online by TBD is out.
 - Everyone left has 1 life and no grace.
 - The border shrinks to 64x64 over 1 hour.
 
