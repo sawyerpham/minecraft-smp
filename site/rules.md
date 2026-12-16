@@ -10,7 +10,7 @@
 ### When to play
 
 - Open noon to midnight, every day but Tuesday and Thursday.
-- Play 2 hours a week or lose a life. AFK doesn't count.
+- Playing under 2 hours in a week removes a life. AFK time doesn't count.
 
 ### Teams
 
@@ -18,23 +18,23 @@ Teams are 1 to 3 players and have to be approved. Truces are fine, but only one 
 
 ### Finale
 
-- Sunday, March 7 at TBD. If you're not on by TBD, you're out.
+- Sunday, March 7 at TBD. Anyone not online by TBD is out.
 - Everyone left has 1 life and no grace.
 - The border shrinks to 64x64 over 1 hour.
 
 ### Cheating
 
-Hacks and x-ray get your whole team banned for the season, no refund.
+Hacking or x-raying results in the whole team being banned for the season. No refund.
 
 ## Survival
 
 ### Lives
 
-- Everyone starts with 6. Any death costs one.
-- You can't give them away.
-- At zero you're out, but you can watch the finale.
+- Everyone starts with 6. Any death removes one.
+- Lives are not transferable.
+- Players with no lives are out, but can spectate the finale.
 
-The number next to your name is your lives left:
+The number next to a player's name is their lives left:
 
 ```nametags
 green: 6, 5
@@ -44,12 +44,12 @@ red: 2, 1
 
 ### Grace
 
-- Players can't hurt you for the first 30 minutes of the season.
-- They also can't for 30 minutes after you die, but that ends early if you hit a player or open an enemy chest.
+- No damage from players for the first 30 minutes of the season.
+- No damage from players for 30 minutes after dying. Hitting a player or opening an enemy chest ends this early.
 
 ### Combat logging
 
-Leave within 20 seconds of hitting or being hit by a player and you lose a life and your inventory. Crashing counts. Server crashes and the midnight shutdown don't.
+Leaving within 20 seconds of hitting or being hit by a player removes a life and drops the inventory. Game and internet crashes count. Server crashes and the midnight shutdown don't.
 
 ## World
 
@@ -69,7 +69,7 @@ mace: Maces
 
 ### Map
 
-Centered on 0, 0. Shrinks every Monday. If you're outside, you get teleported in.
+Centered on 0, 0. Shrinks every Monday. Anyone outside gets teleported in.
 
 ```border
 Week 1: 2048x2048, 256x256, 2048x2048
