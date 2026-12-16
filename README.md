@@ -12,8 +12,7 @@ Blocks that draw something special, one `name: value` per line:
 
 | Block | Draws |
 | --- | --- |
-| `facts` | The boxes at the top |
-| `days` | The week strip, listing the play days |
+| `facts` | The list at the top |
 | `nametags` | `green`, `yellow` and `red` nametags |
 | `items` | Banned items. The name is a picture in `site/items/` |
 | `border` | The map and the size table, as Overworld, Nether, End |
