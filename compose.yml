@@ -1,0 +1,35 @@
+# Rules page on the Oracle VM. The shared Caddy (network deploy_default)
+# does HTTPS and proxies minecraft.sawyerpham.dev -> minecraft:8000.
+#   docker compose up -d   (once; after that the sync container pulls main every 30 seconds)
+services:
+  minecraft:
+    image: caddy:2.8.4
+    command: caddy file-server --root /srv/site --listen :8000
+    volumes:
+      - repo:/srv:ro
+    restart: unless-stopped
+    networks: [default, deploy_default]
+
+  sync:
+    image: alpine/git:latest
+    entrypoint: [sh, -c]
+    command:
+      - |
+        while :; do
+          if [ -d /repo/.git ]; then
+            git -C /repo fetch -q --depth 1 origin main && git -C /repo reset -q --hard FETCH_HEAD
+          else
+            git clone -q --depth 1 https://github.com/sawyerpham/minecraft-smp /repo
+          fi
+          sleep 30
+        done
+    volumes:
+      - repo:/repo
+    restart: unless-stopped
+
+volumes:
+  repo:
+
+networks:
+  deploy_default:
+    external: true

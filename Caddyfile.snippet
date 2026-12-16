@@ -1,0 +1,14 @@
+minecraft.sawyerpham.dev {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy no-referrer
+	}
+	# The editor asks for a password. Make the hash with: caddy hash-password
+	basic_auth /edit* {
+		sawyer PASTE_HASH_HERE
+	}
+	reverse_proxy minecraft:8000
+}
