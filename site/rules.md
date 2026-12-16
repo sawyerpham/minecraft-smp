@@ -5,7 +5,7 @@ Minecraft, February 8 to March 7. $5 each, winning team splits the pot evenly.
 ```facts
 Minimum: 2 hours a week
 Open: Noon to midnight, every day but Tue and Thu
-Teams: 1 to 3, approved by Sage, Owen and Sawyer
+Teams: 1 to 3 players
 Difficulty: Easy
 Lives: 6
 ```
@@ -23,11 +23,19 @@ yellow: 3 to 4
 red: 1 to 2
 ```
 
-## Fighting
+## Grace
 
-- Players can't hurt you for the first 30 minutes of the season, or for 30 minutes after you die. Hitting a player or opening an enemy chest ends that early.
-- Leave within 20 seconds of a fight and you lose a life and your inventory, even if your game crashed. Server crashes and the midnight shutdown don't count.
-- Truces are fine. Only one team wins.
+- 30 minutes at the start of the world, and 30 minutes after you die.
+- Only protects you from players.
+- Ends early if you hit a player or open an enemy chest.
+
+## Combat logging
+
+Leave within 20 seconds of hitting or being hit by a player and you lose a life and drop your inventory. Your game or internet crashing counts. Server crashes and the midnight shutdown don't.
+
+## Teams
+
+Sage, Owen and Sawyer approve teams. Truces are fine, but only one team wins the pot.
 
 ## Banned
 
@@ -57,4 +65,4 @@ Finale: 512x512 to 64x64, Closed, Closed
 
 Sunday, March 7. Start time TBD, and anyone not online by TBD is out.
 
-Everyone left has 1 life and no protection. The border closes to 64x64 over an hour and stays there until one team is left.
+Everyone left has 1 life and no grace. The border shrinks from 512x512 to 64x64 over 1 hour, then stays there until one team is left.
