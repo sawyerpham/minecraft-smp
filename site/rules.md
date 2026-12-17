@@ -32,7 +32,7 @@ Playing under 2 hours in a week removes a life. AFK time doesn't count.
 
 ### Finale
 
-- Date: last play day of week 4
+- Date: Sunday of week 4
 - Start: TBD
 - Cutoff: anyone not online by TBD is out
 - Grace: none
