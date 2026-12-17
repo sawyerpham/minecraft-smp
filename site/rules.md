@@ -63,7 +63,7 @@ red: 2, 1
 
 - Protects from: players only
 - Start of the season: 30 minutes
-- After dying: 30 minutes, or until hitting a player or opening an enemy chest
+- After dying: 30 minutes, or until hitting a player
 
 ### Combat logging
 
