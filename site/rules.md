@@ -36,7 +36,7 @@ Playing under 2 hours in a week removes a life. AFK time doesn't count.
 - Start: TBD
 - Cutoff: anyone not online by TBD is out
 - Grace: none
-- Border: shrinks to 64x64 over 1 hour
+- Border: shrinks to 128x128 over 1 hour
 
 ### Cheating
 
@@ -87,7 +87,6 @@ red: 2, 1
 totem: Totems
 elytra: Elytras
 end_crystal: Crystals
-minecart_tnt: TNT minecarts
 mace: Maces
 respawn_anchor: Respawn anchors
 enchanted_golden_apple: Enchanted golden apples
@@ -96,13 +95,10 @@ enchanted_golden_apple: Enchanted golden apples
 ### Map
 
 - Center: 0, 0
-- Shrinks: every Monday
+- Shrinks: only in the finale
 - Anyone outside gets teleported in
 
 ```border
-Week 1: 2048x2048, 1024x1024, 2048x2048
-Week 2: 1536x1536, 768x768, 1536x1536
-Week 3: 1024x1024, 512x512, 1024x1024
-Week 4: 512x512, 256x256, 512x512
-Finale: 512x512 to 64x64, Closed, Closed
+Season: 2048x2048, 1024x1024, 2048x2048
+Finale: 2048x2048 to 128x128, Closed, Closed
 ```
