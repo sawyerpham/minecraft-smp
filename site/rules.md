@@ -75,6 +75,7 @@ red: 2, 1
 
 ### Settings
 
+- Edition: Bedrock
 - Difficulty: easy
 - Keep inventory: off
 
