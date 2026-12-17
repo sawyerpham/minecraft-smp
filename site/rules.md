@@ -49,6 +49,7 @@ Playing under 2 hours in a week removes a life. AFK time doesn't count.
 
 - Start: 6 each
 - Any death removes one
+- Late joiners: 2 fewer lives for each week missed
 - Lives are not transferable
 - Players with no lives are out, but can spectate the finale
 
