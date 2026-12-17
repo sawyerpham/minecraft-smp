@@ -99,7 +99,7 @@ tipped_arrow: Tipped arrows
 
 ### Map
 
-- Anyone outside gets teleported in
+- Anyone outside border gets teleported in
 
 ```border
 Season: 2048x2048, 1024x1024, 2048x2048
