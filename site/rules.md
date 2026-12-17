@@ -94,8 +94,6 @@ enchanted_golden_apple: Enchanted golden apples
 
 ### Map
 
-- Center: 0, 0
-- Shrinks: only in the finale
 - Anyone outside gets teleported in
 
 ```border
