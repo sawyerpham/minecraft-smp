@@ -26,6 +26,7 @@ Playing under 2 hours in a week removes a life. AFK time doesn't count.
 ### Teams
 
 - Size: 1 to 3 players
+- Friendly fire: on
 - Teams have to be approved
 - Truces are fine, but only one team can win
 
