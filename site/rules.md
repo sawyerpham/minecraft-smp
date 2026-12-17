@@ -86,6 +86,8 @@ elytra: Elytras
 end_crystal: Crystals
 minecart_tnt: TNT minecarts
 mace: Maces
+respawn_anchor: Respawn anchors
+enchanted_golden_apple: Enchanted golden apples
 ```
 
 ### Map
