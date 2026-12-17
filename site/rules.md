@@ -13,9 +13,9 @@
 
 | Day | Open |
 | --- | --- |
-| Monday | Noon to midnight |
+| Monday | Closed |
 | Tuesday | Closed |
-| Wednesday | Noon to midnight |
+| Wednesday | Closed |
 | Thursday | Closed |
 | Friday | Noon to midnight |
 | Saturday | Noon to midnight |
