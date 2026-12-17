@@ -5,9 +5,10 @@
 ### Dates and buy in
 
 - Dates: TBD to TBD
-- Buy in: $5 each
+- Buy in: $5 each, paid before joining, no refunds
 - Prize:
 - Winner takes all (winning team splits the pot)
+- Eliminated teammates still get a share
 
 ### When to play
 
@@ -35,12 +36,17 @@ Playing under 2 hours in a week removes a life. AFK time doesn't count.
 - Date: Sunday of week 4
 - Start: TBD
 - Cutoff: anyone not online by TBD is out
+- Leaving after the cutoff: out, even for internet drops
+- Lives: 1 each
 - Grace: none
 - Border: shrinks to 128x128 over 1 hour
+- Below Y 50 after the border stops: out
+- Ends: when one team is left, even past midnight
+- Tie: last to die wins
 
 ### Cheating
 
-- Hacking or x-raying results in the whole team being banned for the season
+- Hacking, x-raying, duping or crashing the server results in the whole team being banned for the season
 - No refunds on ban
 
 ## Survival
