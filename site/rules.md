@@ -22,7 +22,7 @@
 | Saturday | Noon to midnight |
 | Sunday | Noon to midnight |
 
-Playing under 2 hours in a week removes a life. AFK time doesn't count.
+Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
 ### Teams
 
@@ -37,12 +37,10 @@ Playing under 2 hours in a week removes a life. AFK time doesn't count.
 - Start: TBD
 - Cutoff: anyone not online by TBD is out
 - Leaving after the cutoff: out, even for internet drops
-- Lives: 1 each
+- All living players' lives are set to 1
 - Grace: none
 - Border: shrinks to 128x128 over 1 hour
-- Below Y 50 after the border stops: out
-- Ends: when one team is left, even past midnight
-- Tie: last to die wins
+- 
 
 ### Cheating
 
