@@ -90,6 +90,7 @@ end_crystal: Crystals
 mace: Maces
 respawn_anchor: Respawn anchors
 enchanted_golden_apple: Enchanted golden apples
+tipped_arrow: Tipped arrows
 ```
 
 ### Map
