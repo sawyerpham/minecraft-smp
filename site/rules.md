@@ -6,7 +6,8 @@
 
 - Dates: TBD to TBD
 - Buy in: $5 each
-- Prize: winning team splits the pot evenly
+- Prize:
+- Winner takes all (winning team splits the pot)
 
 ### When to play
 
@@ -33,14 +34,13 @@ Playing under 2 hours in a week removes a life. AFK time doesn't count.
 - Date: last play day of week 4
 - Start: TBD
 - Cutoff: anyone not online by TBD is out
-- Lives: 1 each
 - Grace: none
 - Border: shrinks to 64x64 over 1 hour
 
 ### Cheating
 
 - Hacking or x-raying results in the whole team being banned for the season
-- No refund
+- No refunds on ban
 
 ## Survival
 
