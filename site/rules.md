@@ -40,7 +40,7 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 - All living players' lives are set to 1
 - Grace: none
 - Border: shrinks to 128x128 over 1 hour
-- 
+- After the border stops: everyone's coordinates shown every 30 seconds
 
 ### Cheating
 
