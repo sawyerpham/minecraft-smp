@@ -4,8 +4,9 @@
 
 ### Dates and buy in
 
-- TBD to TBD.
-- $5 each. Winning team splits the pot evenly.
+- Dates: TBD to TBD
+- Buy in: $5 each
+- Prize: winning team splits the pot evenly
 
 ### When to play
 
@@ -23,25 +24,32 @@ Playing under 2 hours in a week removes a life. AFK time doesn't count.
 
 ### Teams
 
-Teams are 1 to 3 players and have to be approved. Truces are fine, but only one team can win.
+- Size: 1 to 3 players
+- Teams have to be approved
+- Truces are fine, but only one team can win
 
 ### Finale
 
-- Last play day of week 4, starting at TBD. Anyone not online by TBD is out.
-- Everyone left has 1 life and no grace.
-- The border shrinks to 64x64 over 1 hour.
+- Date: last play day of week 4
+- Start: TBD
+- Cutoff: anyone not online by TBD is out
+- Lives: 1 each
+- Grace: none
+- Border: shrinks to 64x64 over 1 hour
 
 ### Cheating
 
-Hacking or x-raying results in the whole team being banned for the season. No refund.
+- Hacking or x-raying results in the whole team being banned for the season
+- No refund
 
 ## Survival
 
 ### Lives
 
-- Everyone starts with 6. Any death removes one.
-- Lives are not transferable.
-- Players with no lives are out, but can spectate the finale.
+- Start: 6 each
+- Any death removes one
+- Lives are not transferable
+- Players with no lives are out, but can spectate the finale
 
 The number next to a player's name is their lives left:
 
@@ -53,18 +61,22 @@ red: 2, 1
 
 ### Grace
 
-- No damage from players for the first 30 minutes of the season.
-- No damage from players for 30 minutes after dying. Hitting a player or opening an enemy chest ends this early.
+- Protects from: players only
+- Start of the season: 30 minutes
+- After dying: 30 minutes, or until hitting a player or opening an enemy chest
 
 ### Combat logging
 
-Leaving within 20 seconds of hitting or being hit by a player removes a life and drops the inventory. Game and internet crashes count. Server crashes and the midnight shutdown don't.
+- Leaving within 20 seconds of hitting or being hit by a player removes a life and drops the inventory
+- Counts: game and internet crashes
+- Doesn't count: server crashes and the midnight shutdown
 
 ## World
 
 ### Settings
 
-Easy difficulty, keep inventory off.
+- Difficulty: easy
+- Keep inventory: off
 
 ### Banned items
 
@@ -78,7 +90,9 @@ mace: Maces
 
 ### Map
 
-Centered on 0, 0. Shrinks every Monday. Anyone outside gets teleported in.
+- Center: 0, 0
+- Shrinks: every Monday
+- Anyone outside gets teleported in
 
 ```border
 Week 1: 2048x2048, 256x256, 2048x2048
