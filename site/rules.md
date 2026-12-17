@@ -69,7 +69,7 @@ red: 2, 1
 
 ### Combat logging
 
-- Leaving within 20 seconds of hitting or being hit by a player removes a life and drops the inventory
+- Leaving within 20 seconds of hitting or being hit by a player counts as a death
 - Counts: game and internet crashes
 - Doesn't count: server crashes and the midnight shutdown
 
