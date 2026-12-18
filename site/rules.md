@@ -87,6 +87,7 @@ red: 2, 1
 - Bedrock Edition
 - Difficulty: normal
 - Keep inventory: off
+- Locator bar: disabled
 
 ### Banned items
 
