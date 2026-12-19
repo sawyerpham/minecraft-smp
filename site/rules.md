@@ -88,6 +88,7 @@ red: 2, 1
 - Difficulty: normal
 - Keep inventory: off
 - Locator bar: disabled
+- Required sleeping players: 50%
 
 ### Banned items
 
