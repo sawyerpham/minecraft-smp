@@ -37,6 +37,7 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 - Date: Sunday of week 4
 - Start: TBD
 - Cutoff: anyone not online 15 minutes after the start is out
+- Leaving before the cutoff: fine if back online by the cutoff, unless combat logging
 - Leaving after the cutoff: out, even for internet drops
 - All living players' lives are set to 1
 - Bonus: players with 4 to 6 lives before the finale get +2 hearts, players with 1 to 3 get none
