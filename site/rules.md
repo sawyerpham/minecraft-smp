@@ -59,7 +59,7 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 - Any type of death removes one
 - Late joiners: 2 fewer lives for each week missed, no joining in week 4
 - Lives are not transferable
-- Players with no lives are out, but can spectate the finale
+- Players with no lives are out
 
 The number next to a player's name is their lives left:
 
