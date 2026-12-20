@@ -4,7 +4,8 @@ const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&
 const pairs = t => t.split('\n').filter(l => l.trim()).map(l => { const i = l.indexOf(':'); return i < 0 ? [l.trim(), ''] : [l.slice(0, i).trim(), l.slice(i + 1).trim()]; });
 
 const blocks = {
-  nametags: t => `<ul class="tags">${pairs(t).flatMap(([c, v]) => (v.match(/\d+/g) || []).map(n => `<li class="tag ${esc(c.toLowerCase())}">${n} Steve</li>`)).join('')}</ul>`,
+  // A line without a colon is a note under the three tags before it
+  nametags: t => `<ul class="tags">${pairs(t).flatMap(([c, v]) => !v ? `<li class="note">${esc(c)}</li>` : (v.match(/\d+/g) || []).map(n => `<li class="tag ${esc(c.toLowerCase())}">${n} Steve</li>`)).join('')}</ul>`,
   items: t => `<ul class="items">${pairs(t).map(([f, v]) => `<li><img src="items/${esc(f)}.png" alt="" width="48" height="48">${esc(v)}</li>`).join('')}</ul>`,
   border: t => { const r = pairs(t); return `<table class="sizes"><thead><tr><td></td><th scope="col">Overworld</th><th scope="col">Nether</th><th scope="col">End</th></tr></thead><tbody>${r.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th>${v.split(',').map(c => `<td>${esc(c.trim())}</td>`).join('')}</tr>`).join('')}</tbody></table>`; },
 };

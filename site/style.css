@@ -23,7 +23,8 @@ tbody th { font-weight: 600; white-space: nowrap; }
 
 .tag { display: inline-block; padding: 1px 8px; background: #2b2b2b; font-weight: 600; white-space: nowrap; }
 .tags { display: grid; grid-template-columns: repeat(6, max-content); gap: 8px; margin-top: 12px; padding: 0; list-style: none; }
-.tags li { margin: 0; }
+.tags li { margin: 0; grid-row: 1; }
+.tags .note { grid-row: 2; grid-column: span 3; border: 1px solid var(--line); font-size: .85rem; text-align: center; }
 .green { color: #55ff55; } .yellow { color: #ffff55; } .red { color: #ff5555; }
 
 blockquote { margin-top: 14px; padding: 12px 14px; border: 1px solid var(--red); }
@@ -47,6 +48,7 @@ textarea { border: 0; border-right: 1px solid var(--line); background: var(--car
 @media (max-width: 700px) { .editing { grid-template: auto 1fr 1fr / 1fr; } textarea { border-right: 0; border-bottom: 1px solid var(--line); } }
 @media (max-width: 480px) {
   .tags { grid-template-columns: repeat(3, max-content); }
+  .tags li, .tags .note { grid-row: auto; }
   .sizes { font-size: .8rem; }
   .sizes th, .sizes td { padding-left: 4px; padding-right: 4px; }
   .sizes th:first-child { padding-left: 0; }

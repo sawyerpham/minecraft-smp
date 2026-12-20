@@ -65,8 +65,11 @@ The number next to a player's name is their lives left:
 
 ```nametags
 green: 6, 5
-yellow: 4, 3
+yellow: 4
++2 hearts in finale
+yellow: 3
 red: 2, 1
++0 hearts in finale
 ```
 
 ### Grace
