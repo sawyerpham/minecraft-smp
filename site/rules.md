@@ -41,7 +41,7 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 - Leaving after the cutoff: out, even for internet drops
 - All living players' lives are set to 1
 - Bonus: players with 4 to 6 lives before the finale get +2 hearts, players with 1 to 3 get none
-- Border: shrinks to 128x128 over 1 hour
+- Border: shrinks to 128x128 over 2 hours, then to 16x16 over 30 minutes
 - After the border stops: everyone's coordinates shown every 30 seconds
 - Server crash: nobody is out, continues where it left off
 - Tie: last to die wins
@@ -113,5 +113,5 @@ tipped_arrow: Tipped arrows
 
 ```border
 Season: 2048x2048, 1024x1024, 2048x2048
-Finale: 2048x2048 to 128x128, Closed, Closed
+Finale: 2048x2048 to 16x16, Closed, Closed
 ```
