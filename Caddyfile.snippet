@@ -6,8 +6,9 @@ minecraft.sawyerpham.dev {
 		X-Frame-Options DENY
 		Referrer-Policy no-referrer
 	}
-	# The editor asks for a password. Make the hash with: caddy hash-password
-	basic_auth /edit* {
+	# The editor and the guides ask for a password. Make the hash with: caddy hash-password
+	@private path /edit* /guide*
+	basic_auth @private {
 		sawyer PASTE_HASH_HERE
 	}
 	reverse_proxy minecraft:8000
