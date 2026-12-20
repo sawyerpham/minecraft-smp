@@ -57,7 +57,7 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
 - Start: 6 each
 - Any type of death removes one
-- Late joiners: 2 fewer lives for each week missed, no joining in week 4
+- Late joiners: start with 3 lives in week 2, no joining from week 3 on
 - Lives are not transferable
 - Players with no lives are out
 
