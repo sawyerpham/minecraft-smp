@@ -13,7 +13,7 @@
 | Day | Open |
 | --- | --- |
 | Monday to Thursday | Closed |
-| Friday to Sunday | Noon to midnight |
+| Friday to Sunday | Noon to midnight CST |
 
 Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
