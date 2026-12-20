@@ -77,7 +77,7 @@ red: 2, 1
 
 - Protects from: players only
 - Start of the season: 30 minutes
-- After dying: 10 minutes, or until hitting a player
+- After dying: 10 minutes, removed when hitting a player
 
 ### Combat logging
 
