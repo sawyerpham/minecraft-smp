@@ -48,7 +48,7 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
 ### Cheating
 
-- Hacking, x-raying, duping or crashing the server results in the whole team being banned for the season
+- Hacking, x-raying, autoclicking, duping or crashing the server results in the whole team being instantly banned for the season
 - No refunds on ban
 
 ## Survival
