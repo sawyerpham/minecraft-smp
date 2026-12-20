@@ -6,21 +6,14 @@
 
 - Dates: TBD to TBD
 - Buy in: $5 each, paid before joining, no refunds
-- Prize:
-- Winner takes all (winning team splits the pot)
-- Eliminated teammates still get a share
+- Prize: winning team splits the pot, eliminated teammates included
 
 ### When to play
 
 | Day | Open |
 | --- | --- |
-| Monday | Closed |
-| Tuesday | Closed |
-| Wednesday | Closed |
-| Thursday | Closed |
-| Friday | Noon to midnight |
-| Saturday | Noon to midnight |
-| Sunday | Noon to midnight |
+| Monday to Thursday | Closed |
+| Friday to Sunday | Noon to midnight |
 
 Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
@@ -36,13 +29,17 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
 - Date: Sunday of week 4
 - Start: TBD
-- Cutoff: anyone not online 15 minutes after the start is out
+
+| Time in | What happens |
+| --- | --- |
+| 0:00 | All living players' lives are set to 1, border starts shrinking |
+| 0:15 | Cutoff: anyone not online is out |
+| 2:00 | Border reaches 128x128 |
+| 2:30 | Border stops at 16x16, everyone's coordinates shown every 30 seconds |
+
 - Leaving before the cutoff: fine if back online by the cutoff, unless combat logging
 - Leaving after the cutoff: out, even for internet drops
-- All living players' lives are set to 1
 - Bonus: players with 4 to 6 lives before the finale get +2 hearts, players with 1 to 3 get none
-- Border: shrinks to 128x128 over 2 hours, then to 16x16 over 30 minutes
-- After the border stops: everyone's coordinates shown every 30 seconds
 - Server crash: nobody is out, continues where it left off
 - Tie: last to die wins
 
@@ -55,9 +52,13 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
 ### Lives
 
-- Start: 6 each
+| Joined in | Starting lives |
+| --- | --- |
+| Week 1 | 6 |
+| Week 2 | 3 |
+| Week 3 or 4 | Can't join |
+
 - Any type of death removes one
-- Late joiners: start with 3 lives in week 2, no joining from week 3 on
 - Lives are not transferable
 - Players with no lives are out
 
