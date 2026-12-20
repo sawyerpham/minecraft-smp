@@ -22,7 +22,7 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 - Size: 1 to 3 players
 - Friendly fire: on
 - Teams have to be approved
-- No switching teams
+- No switching teams after start of season
 - Truces are fine, but only one team can win
 
 ### Finale
