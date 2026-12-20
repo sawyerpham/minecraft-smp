@@ -39,6 +39,7 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 - Cutoff: anyone not online 15 minutes after the start is out
 - Leaving after the cutoff: out, even for internet drops
 - All living players' lives are set to 1
+- Bonus: players with 4 to 6 lives before the finale get +2 hearts, players with 1 to 3 get none
 - Grace: none
 - Border: shrinks to 128x128 over 1 hour
 - After the border stops: everyone's coordinates shown every 30 seconds
