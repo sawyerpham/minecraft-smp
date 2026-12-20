@@ -108,6 +108,7 @@ tipped_arrow: Tipped arrows
 
 ### Map
 
+- Center of the world and the finale: 0, 0
 - Anyone outside border gets teleported in
 
 ```border
