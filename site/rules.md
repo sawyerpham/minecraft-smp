@@ -30,12 +30,12 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 - Date: Sunday of week 4
 - Start: TBD
 
-| Time in | What happens |
+| When | What happens |
 | --- | --- |
-| 0:00 | All living players' lives are set to 1, border starts shrinking |
-| 0:15 | Cutoff: anyone not online is out |
-| 2:00 | Border reaches 128x128 |
-| 2:30 | Border stops at 16x16, everyone's coordinates shown every 30 seconds |
+| Start | All living players' lives are set to 1, border starts shrinking |
+| 15 minutes in | Cutoff: anyone not online is out |
+| 2 hours in | Border reaches 128x128 |
+| 2.5 hours in | Border stops at 16x16, everyone's coordinates shown every 30 seconds |
 
 - Leaving before the cutoff: fine if back online by the cutoff, unless combat logging
 - Leaving after the cutoff: out, even for internet drops
