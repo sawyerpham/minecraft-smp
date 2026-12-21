@@ -24,17 +24,14 @@ marked.use({ renderer: {
 function groupTeams(table) {
   if (!table?.tBodies.length) return;
   let label = '';
-  let team = 0;
   for (const row of table.tBodies[0].rows) {
     const cell = row.cells[row.cells.length - 1];
     if (cell.textContent.trim()) {
       label = cell.textContent.trim();
-      team++;
     } else {
       row.classList.add('teammate');
       cell.textContent = label;
     }
-    row.classList.toggle('shaded', team % 2 === 0);
   }
 }
 
