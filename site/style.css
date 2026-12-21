@@ -34,11 +34,13 @@ table + p { color: var(--muted); font-size: .9rem; }
 #finale + ul + table th:first-child { width: 25%; }
 #confirmed-teams + table :is(th, td):last-child, .sizes :is(th, td):not(:first-child) { text-align: right; }
 #confirmed-teams + table :is(th, td):first-child { width: 28%; }
-/* A blank Team cell continues the previous team, up to three players. */
-#confirmed-teams + table tbody tr:nth-child(even of tr:has(td:last-child:not(:empty))) {
-  &,
-  & + tr:has(td:last-child:empty),
-  & + tr:has(td:last-child:empty) + tr:has(td:last-child:empty) { background: light-dark(#e5e5e5, #2d2d2d); }
+#confirmed-teams + table .shaded { background: light-dark(#e5e5e5, #2d2d2d); }
+#confirmed-teams + table .team-start td { position: relative; border-top: 13px solid var(--bg); }
+#confirmed-teams + table .team-start td::before {
+  content: "";
+  position: absolute;
+  inset: -7px 0 auto;
+  border-top: 1px solid light-dark(#bbb, #555);
 }
 #confirmed-teams + table tbody td:first-child { font-weight: 600; }
 #confirmed-teams + table tbody tr { border: 0; }

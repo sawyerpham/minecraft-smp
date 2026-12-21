@@ -20,4 +20,27 @@ marked.use({ renderer: {
   heading({ tokens, depth, text }) { return `<h${depth} id="${text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}">${this.parser.parseInline(tokens)}</h${depth}>`; },
 } });
 
-const show = text => { document.getElementById('rules').innerHTML = marked.parse(text); };
+/** A blank team cell continues the previous team in rules.md. */
+function groupTeams(table) {
+  if (!table?.tBodies.length) return;
+  let label = '';
+  let team = 0;
+  for (const row of table.tBodies[0].rows) {
+    const cell = row.cells[row.cells.length - 1];
+    if (cell.textContent.trim()) {
+      label = cell.textContent.trim();
+      if (team) row.classList.add('team-start');
+      team++;
+    } else {
+      cell.textContent = label;
+    }
+    row.classList.toggle('shaded', team % 2 === 0);
+  }
+}
+
+/** Render the rules and roster in the live page and editor preview. */
+const show = text => {
+  const rules = document.getElementById('rules');
+  rules.innerHTML = marked.parse(text);
+  groupTeams(rules.querySelector('#confirmed-teams + table'));
+};
