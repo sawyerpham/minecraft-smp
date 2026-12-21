@@ -38,7 +38,6 @@ thead th { text-align: center; font-weight: 700; }
 tbody th { font-weight: 600; }
 table + p { color: var(--muted); font-size: .9rem; }
 #finale + ul + table th:first-child { width: 26%; }
-#confirmed-teams + table .teammate td { border-top-style: hidden; }
 
 .tag { display: inline-block; padding: 1px 8px; background: #2b2b2b; font-weight: 600; white-space: nowrap; }
 .tags { display: grid; grid-template-columns: repeat(6, max-content); gap: 8px; margin-top: 12px; padding: 0; list-style: none; }

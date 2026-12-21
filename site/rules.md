@@ -12,15 +12,15 @@ The last team standing wins the entire pot.
 
 If multiple teams remain at the end of week four, a shrinking world border forces a final showdown.
 
-### Confirmed Teams
+### Confirmed Players
 
-| Player | Gamertag | Team |
-| --- | --- | --- |
-| Sawyer | NerdGamer213250 | Solo |
-| Sage | Bigwojo | Solo |
-| Owen | Purplerex24 | Duo |
-| Josh | PupWarrior06 | |
-| Ryan | | |
+| Player | Gamertag |
+| --- | --- |
+| Sawyer | NerdGamer213250 |
+| Sage | Bigwojo |
+| Owen | Purplerex24 |
+| Josh | PupWarrior06 |
+| Ryan | |
 
 ## Season
 

@@ -20,26 +20,8 @@ marked.use({ renderer: {
   heading({ tokens, depth, text }) { return `<h${depth} id="${text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}">${this.parser.parseInline(tokens)}</h${depth}>`; },
 } });
 
-/** Two blank cells mark an unassigned player. A blank team alone continues the group. */
-function groupTeams(table) {
-  if (!table?.tBodies.length) return;
-  let label = '';
-  for (const row of table.tBodies[0].rows) {
-    const cell = row.cells[row.cells.length - 1];
-    if (cell.textContent.trim()) {
-      label = cell.textContent.trim();
-    } else if (!row.cells[1].textContent.trim()) {
-      label = '';
-    } else if (label) {
-      row.classList.add('teammate');
-      cell.textContent = label;
-    }
-  }
-}
-
 /** Render the rules and roster in the live page and editor preview. */
 const show = text => {
   const rules = document.getElementById('rules');
   rules.innerHTML = marked.parse(text);
-  groupTeams(rules.querySelector('#confirmed-teams + table'));
 };
