@@ -2,15 +2,13 @@
 
 ## Game mode
 
-Teams compete to be the last team standing in a 2048x2048 world for a cash prize.
+A competitive, vanilla-style Minecraft Bedrock SMP in a 2048×2048 world. Play solo or in teams of up to three for a cash prize.
 
-Everyone starts with 6 lives and if they reach 0 they are banned for the rest of the season.
+Everyone starts with six lives. Each death costs one life. Losing all six results in a ban for the remainder of the season.
 
-If there are still teams by the end of week 4, a finale will happen Sunday of week 4. 
+The last team standing wins the entire pot.
 
-Before finale, if you have 4+ lives, you'll be given +2 hearts.
-
-In the finale, the border shrinks and players' coordinates will be displayed in chat every 30 seconds.
+If multiple teams remain at the end of week four, a shrinking world border forces a final showdown.
 
 ### Confirmed Teams
 
