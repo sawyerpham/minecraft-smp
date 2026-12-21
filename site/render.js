@@ -29,7 +29,6 @@ function groupTeams(table) {
     const cell = row.cells[row.cells.length - 1];
     if (cell.textContent.trim()) {
       label = cell.textContent.trim();
-      if (team) row.classList.add('team-start');
       team++;
     } else {
       cell.textContent = label;
