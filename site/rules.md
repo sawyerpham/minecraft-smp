@@ -4,9 +4,9 @@
 
 Four weekends of vanilla-style Bedrock survival in a 2048×2048 Overworld. Teams of 1 to 3 build bases, gear up and fight other teams.
 
-Players start with 6 lives in week 1. Each death costs 1 life. At 0, the player is out.
+Players start with 6 lives in week 1. Each death costs 1 life. At 0 lives, the player is banned for the rest of the season.
 
-In the finale, everyone still alive gets 1 life and the border shrinks to 16×16. The last team standing splits the pot.
+At the start of the finale, all surviving players are set to 1 life. Those who had 4 to 6 lives get 2 extra hearts. The border shrinks to 16×16. The last team standing splits the pot.
 
 ## Season
 
