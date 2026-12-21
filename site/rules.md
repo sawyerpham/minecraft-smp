@@ -1,5 +1,13 @@
 # Minecraft last team standing
 
+## Game mode
+
+Four weekends of vanilla-style Bedrock survival in a 2048×2048 Overworld. Teams of 1 to 3 build bases, gear up and fight other teams.
+
+Players start with 6 lives in week 1. Each death costs 1 life. At 0, the player is out.
+
+In the finale, everyone still alive gets 1 life and the border shrinks to 16×16. The last team standing splits the pot.
+
 ## Season
 
 ### Dates and buy in
