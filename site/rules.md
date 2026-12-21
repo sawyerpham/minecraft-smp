@@ -8,6 +8,13 @@ Players start with 6 lives in week 1. Each death costs 1 life. At 0 lives, the p
 
 At the start of the finale, all surviving players are set to 1 life. Those who had 4 to 6 lives get 2 extra hearts. The border shrinks to 16×16. The last team standing splits the pot.
 
+### Confirmed Teams
+
+| Player | Gamertag | Team |
+| --- | --- | --- |
+| Sawyer | NerdGamer213250 | Solo |
+| Sage | Bigwojo | Solo |
+
 ## Season
 
 ### Dates and buy in
@@ -24,6 +31,14 @@ At the start of the finale, all surviving players are set to 1 life. Those who h
 | Friday to Sunday | Noon to midnight CST |
 
 Playing under 2 hours in a week removes two lives. AFK time doesn't count.
+
+### Teams
+
+- Size: 1 to 3 players
+- Friendly fire: on
+- Teams have to be approved
+- No switching teams after start of season
+- Truces are fine, but only one team can win
 
 ### Finale
 
@@ -47,19 +62,6 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
 - Hacking, x-raying, autoclicking, duping or crashing the server results in the whole team being instantly banned for the season
 - No refunds on ban
-
-## Teams
-
-- Size: 1 to 3 players
-- Friendly fire: on
-- Teams have to be approved
-- No switching teams after start of season
-- Truces are fine, but only one team can win
-
-| Player | Gamertag | Team |
-| --- | --- | --- |
-| Sawyer | NerdGamer213250 | Solo |
-| Sage | Bigwojo | Solo |
 
 ## Survival
 
