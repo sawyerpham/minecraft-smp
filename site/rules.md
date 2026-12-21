@@ -17,19 +17,6 @@
 
 Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
-### Teams
-
-- Size: 1 to 3 players
-- Friendly fire: on
-- Teams have to be approved
-- No switching teams after start of season
-- Truces are fine, but only one team can win
-
-| Player | Gamertag | Team |
-| --- | --- | --- |
-| Sawyer | NerdGamer213250 | Solo |
-| Sage | Bigwojo | Solo |
-
 ### Finale
 
 - Date: Sunday of week 4
@@ -52,6 +39,19 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 
 - Hacking, x-raying, autoclicking, duping or crashing the server results in the whole team being instantly banned for the season
 - No refunds on ban
+
+## Teams
+
+- Size: 1 to 3 players
+- Friendly fire: on
+- Teams have to be approved
+- No switching teams after start of season
+- Truces are fine, but only one team can win
+
+| Player | Gamertag | Team |
+| --- | --- | --- |
+| Sawyer | NerdGamer213250 | Solo |
+| Sage | Bigwojo | Solo |
 
 ## Survival
 
