@@ -2,9 +2,9 @@
 
 ## Game mode
 
-Teams of 1 to 3 compete in a 2048×2048 Overworld on Bedrock. The season ends as soon as only one team has players left. That team splits the pot.
+Teams compete to be the last one standing in a 2048x2048 world.
 
-Players start with 6 lives in week 1. Each death costs 1 life. At 0 lives, the player is banned for the rest of the season.
+Everyone starts with 6 lives and if they reach 0 they are out for the entire season.
 
 The week 4 finale only happens if multiple teams remain. The border shrinks to 16×16 and all surviving players start the finale with 1 life. Players who had 4 to 6 lives get 2 extra hearts.
 
