@@ -4,6 +4,8 @@
 
 A competitive, vanilla-style Minecraft Bedrock SMP in a 2048×2048 world. Play solo or in teams of up to three for a **$25** cash prize.
 
+**Weekends only.** The server is open Friday through Sunday, so no one can get ahead during the week.
+
 Everyone starts with six lives. Each death costs one life. Losing all six results in a ban for the remainder of the season.
 
 The last team standing wins the entire pot.
