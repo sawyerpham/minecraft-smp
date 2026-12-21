@@ -31,6 +31,7 @@ function groupTeams(table) {
       label = cell.textContent.trim();
       team++;
     } else {
+      row.classList.add('teammate');
       cell.textContent = label;
     }
     row.classList.toggle('shaded', team % 2 === 0);
