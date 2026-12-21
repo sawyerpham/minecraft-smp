@@ -14,6 +14,8 @@ The week 4 finale only happens if multiple teams remain. The border shrinks to 1
 | --- | --- | --- |
 | Sawyer | NerdGamer213250 | Solo |
 | Sage | Bigwojo | Solo |
+| Owen | Purplerex24 | Duo |
+| Josh | — | |
 
 ## Season
 
