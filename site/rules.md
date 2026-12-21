@@ -92,13 +92,15 @@ red: 2, 1
 
 ## World
 
-### Settings
+### Map
 
-- Bedrock Edition
-- Difficulty: normal
-- Keep inventory: off
-- Locator bar: disabled
-- Required sleeping players: 50%
+- Center of the world and the finale: 0, 0
+- Anyone outside border gets teleported in
+
+```border
+Season: 2048x2048, 1024x1024, 2048x2048
+Finale: 2048x2048 to 16x16, Closed, Closed
+```
 
 ### Banned items
 
@@ -112,12 +114,10 @@ enchanted_golden_apple: Enchanted golden apples
 tipped_arrow: Tipped arrows
 ```
 
-### Map
+### Settings
 
-- Center of the world and the finale: 0, 0
-- Anyone outside border gets teleported in
-
-```border
-Season: 2048x2048, 1024x1024, 2048x2048
-Finale: 2048x2048 to 16x16, Closed, Closed
-```
+- Bedrock Edition
+- Difficulty: normal
+- Keep inventory: off
+- Locator bar: disabled
+- Required sleeping players: 50%
