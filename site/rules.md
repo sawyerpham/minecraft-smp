@@ -24,7 +24,7 @@ If multiple teams remain at the end of week four, a shrinking world border force
 
 ## How to join
 
-Add the SMP account shared by the host as an Xbox friend. Once accepted, open **Play > Friends** in Minecraft Bedrock and join the SMP.
+Add **MCGameLobby** as an Xbox friend. Once accepted, open **Play > Friends** in Minecraft Bedrock and join the SMP.
 
 ## Season
 
