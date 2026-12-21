@@ -25,6 +25,11 @@ Playing under 2 hours in a week removes two lives. AFK time doesn't count.
 - No switching teams after start of season
 - Truces are fine, but only one team can win
 
+| Player | Gamertag | Team |
+| --- | --- | --- |
+| Sawyer | NerdGamer213250 | Solo |
+| Sage | Bigwojo | Solo |
+
 ### Finale
 
 - Date: Sunday of week 4
