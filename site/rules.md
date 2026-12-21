@@ -2,11 +2,15 @@
 
 ## Game mode
 
-Teams compete to be the last one standing in a 2048x2048 world.
+Teams compete to be the last team standing in a 2048x2048 world for a cash prize.
 
-Everyone starts with 6 lives and if they reach 0 they are out for the entire season.
+Everyone starts with 6 lives and if they reach 0 they are banned for the rest of the season.
 
-The week 4 finale only happens if multiple teams remain. The border shrinks to 16×16 and all surviving players start the finale with 1 life. Players who had 4 to 6 lives get 2 extra hearts.
+If there are still teams by the end of week 4, a finale will happen Sunday of week 4. 
+
+Before finale, if you have 4+ lives, you'll be given +2 hearts.
+
+In the finale, the border shrinks and players' coordinates will be displayed in chat every 30 seconds.
 
 ### Confirmed Teams
 
