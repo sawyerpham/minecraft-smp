@@ -11,5 +11,7 @@ minecraft.sawyerpham.dev {
 	basic_auth @private {
 		sawyer PASTE_HASH_HERE
 	}
+	@guides path /guide /guide/*
+	header @guides Cache-Control "private, no-cache"
 	reverse_proxy minecraft:8000
 }
