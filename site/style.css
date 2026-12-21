@@ -16,7 +16,7 @@ p { margin-top: 10px; }
   color: light-dark(#12532b, #91efa7);
   white-space: nowrap;
 }
-ul { margin-top: 10px; padding-left: 20px; }
+ul, ol { margin-top: 10px; padding-left: 20px; }
 li { margin-top: 6px; }
 li::marker { color: var(--muted); }
 
