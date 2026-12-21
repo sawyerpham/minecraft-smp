@@ -20,7 +20,7 @@ If multiple teams remain at the end of week four, a shrinking world border force
 | Sage | Bigwojo |
 | Owen | Purplerex24 |
 | Josh | PupWarrior06 |
-| Ryan | |
+| Ryan | DeathRattle04 |
 
 ## How to join
 
